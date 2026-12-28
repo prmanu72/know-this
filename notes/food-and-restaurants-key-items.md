@@ -1,0 +1,51 @@
+# Food & Restaurants — named items index
+
+Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 12 documented posts. 39 unique named items; 3 are mentioned in more than one saved post.
+
+## Mentioned more than once
+
+- **Hyderabad** — 4 posts: [NOHUNG meal subscription service in Hyderabad](https://www.instagram.com/reel/CmyzB26gtkm/), [Top five street food places in Hyderabad](https://www.instagram.com/reel/CnE5NPjph3O/), [Three-biryani thali at Vaibhav's Kitchen, Hyderabad](https://www.instagram.com/reel/ChZ4-8PpWVd/), [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Pune** — 2 posts: [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/), [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **Warangal** — 2 posts: [Kippis Cafe in Warangal with most items under ₹200](https://www.instagram.com/reel/Cl8wu5XOXyn/), [Chapli kebab at Hotel Caravan, Warangal](https://www.instagram.com/reel/DGs_YVRTuaA/)
+
+## All named items
+
+- **@cafe1oeight** — [Double-decker waffle and a dessert-date tag challenge](https://www.instagram.com/reel/Ci5Fb8ZuJi3/)
+- **Ambur biryani** — [Prakash Raj on why mutton biryani beats chicken biryani](https://www.instagram.com/reel/C1CWNx5yRLM/)
+- **Bahuballi Haleem** — [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Bavdhan** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/)
+- **Bidhannagar** — [Ultimate Chicken Thali at House of Royals, Kolkata](https://www.instagram.com/reel/Cni3DEFoooo/)
+- **Chapli Kebab** — [Chapli kebab at Hotel Caravan, Warangal](https://www.instagram.com/reel/DGs_YVRTuaA/)
+- **Country Chicken Co.** — [Country Chicken Co. store walkthrough](https://www.instagram.com/reel/CaHZXA0BEuh/)
+- **Eskape Rooftop** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/)
+- **Film Companion South** — [Prakash Raj on why mutton biryani beats chicken biryani](https://www.instagram.com/reel/C1CWNx5yRLM/)
+- **Grill-9** — [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Hanamkonda** — [Kippis Cafe in Warangal with most items under ₹200](https://www.instagram.com/reel/Cl8wu5XOXyn/)
+- **Hotel Caravan** — [Chapli kebab at Hotel Caravan, Warangal](https://www.instagram.com/reel/DGs_YVRTuaA/)
+- **House of Royals** — [Ultimate Chicken Thali at House of Royals, Kolkata](https://www.instagram.com/reel/Cni3DEFoooo/)
+- **Hyderabad** — [NOHUNG meal subscription service in Hyderabad](https://www.instagram.com/reel/CmyzB26gtkm/), [Top five street food places in Hyderabad](https://www.instagram.com/reel/CnE5NPjph3O/), [Three-biryani thali at Vaibhav's Kitchen, Hyderabad](https://www.instagram.com/reel/ChZ4-8PpWVd/), [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Jagdamba** — [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **Journeys with Prakash Raj** — [Prakash Raj on why mutton biryani beats chicken biryani](https://www.instagram.com/reel/C1CWNx5yRLM/)
+- **Khed Shivapur** — [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **Kippis Cafe** — [Kippis Cafe in Warangal with most items under ₹200](https://www.instagram.com/reel/Cl8wu5XOXyn/)
+- **Kolkata** — [Ultimate Chicken Thali at House of Royals, Kolkata](https://www.instagram.com/reel/Cni3DEFoooo/)
+- **Kothrud** — [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **LB Nagar** — [Chapli kebab at Hotel Caravan, Warangal](https://www.instagram.com/reel/DGs_YVRTuaA/)
+- **Maratha Samrat** — [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **Mayavi Cave Jungle Lounge and Bar** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/)
+- **NOHUNG** — [NOHUNG meal subscription service in Hyderabad](https://www.instagram.com/reel/CmyzB26gtkm/)
+- **Prakash Raj** — [Prakash Raj on why mutton biryani beats chicken biryani](https://www.instagram.com/reel/C1CWNx5yRLM/)
+- **Pune** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/), [Pune non-vegetarian dining guide for the Akhad season](https://www.instagram.com/p/DbVtHE5jPpb/)
+- **Rohini** — [Double-decker waffle and a dessert-date tag challenge](https://www.instagram.com/reel/Ci5Fb8ZuJi3/)
+- **RRR Thali** — [Three-biryani thali at Vaibhav's Kitchen, Hyderabad](https://www.instagram.com/reel/ChZ4-8PpWVd/)
+- **Secunderabad** — [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Sonu Venugopal** — [Prakash Raj on why mutton biryani beats chicken biryani](https://www.instagram.com/reel/C1CWNx5yRLM/)
+- **Special Haleem** — [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Supreme Haleem** — [Ramadan haleem varieties at Grill-9, Secunderabad](https://www.instagram.com/reel/CcXxEhYorqo/)
+- **Thousand Pillars Hotel** — [Kippis Cafe in Warangal with most items under ₹200](https://www.instagram.com/reel/Cl8wu5XOXyn/)
+- **Tipsy Turtle Poolside** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/)
+- **Ultimate Chicken Thali** — [Ultimate Chicken Thali at House of Royals, Kolkata](https://www.instagram.com/reel/Cni3DEFoooo/)
+- **UlvaCharu Biryani** — [Three-biryani thali at Vaibhav's Kitchen, Hyderabad](https://www.instagram.com/reel/ChZ4-8PpWVd/)
+- **Vaibhav's Kitchen** — [Three-biryani thali at Vaibhav's Kitchen, Hyderabad](https://www.instagram.com/reel/ChZ4-8PpWVd/)
+- **Warangal** — [Kippis Cafe in Warangal with most items under ₹200](https://www.instagram.com/reel/Cl8wu5XOXyn/), [Chapli kebab at Hotel Caravan, Warangal](https://www.instagram.com/reel/DGs_YVRTuaA/)
+- **Windmill Lounge and Bar** — [Four aesthetic restaurants in Bavdhan, Pune](https://www.instagram.com/reel/DZPE5quJTKJ/)

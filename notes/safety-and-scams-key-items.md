@@ -1,0 +1,50 @@
+# Safety & Scams — named items index
+
+Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 21 documented posts. 36 unique named items; 5 are mentioned in more than one saved post.
+
+## Mentioned more than once
+
+- **iPhone** — 2 posts: [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/), [Blocking account changes after iPhone theft](https://www.instagram.com/reel/CqBdcEYAkTg/)
+- **Sanchar Saathi** — 2 posts: [Checking SIM cards registered in your name](https://www.instagram.com/reel/C9qF63EychP/), [Checking SIMs linked to your Aadhaar](https://www.instagram.com/reel/Cuoy3PtJplx/)
+- **CEIR** — 2 posts: [Blocking a lost or stolen phone via CEIR](https://www.instagram.com/reel/CrKSqtjSRd8/), [Block a lost or stolen phone via CEIR](https://www.instagram.com/reel/CqspI1AgiGg/)
+- **StopNCII.org** — 2 posts: [Reporting deepfaked intimate images](https://www.instagram.com/reel/Cvrt6mxMwYi/), [Removing non-consensual intimate images](https://www.instagram.com/reel/CxPhnqjMnnf/)
+- **Hidden Camera Detector** — 2 posts: [Finding hidden cameras in hotel rooms](https://www.instagram.com/reel/CrygSspgXkS/), [Hidden camera detector app for hotels and trial rooms](https://www.instagram.com/reel/CqX4ja-DCky/)
+
+## All named items
+
+- **1033 helpline** — [FASTag scanner failure at toll booths](https://www.instagram.com/reel/CxkMkINNu4u/)
+- **112 India app** — [India's 112 emergency response app](https://www.instagram.com/reel/Cw0Ch6zMQcf/)
+- **Aadhaar** — [Checking SIMs linked to your Aadhaar](https://www.instagram.com/reel/Cuoy3PtJplx/)
+- **Android** — [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/)
+- **Apple ID** — [Blocking account changes after iPhone theft](https://www.instagram.com/reel/CqBdcEYAkTg/)
+- **BeenVerified** — [Opting out of data-broker sites](https://www.instagram.com/reel/Cw5YEG3AI_C/)
+- **C-DAC** — [India's 112 emergency response app](https://www.instagram.com/reel/Cw0Ch6zMQcf/)
+- **CEIR** — [Blocking a lost or stolen phone via CEIR](https://www.instagram.com/reel/CrKSqtjSRd8/), [Block a lost or stolen phone via CEIR](https://www.instagram.com/reel/CqspI1AgiGg/)
+- **ceir.gov.in** — [Block a lost or stolen phone via CEIR](https://www.instagram.com/reel/CqspI1AgiGg/)
+- **Consumer Protection Act** — [How to file a consumer complaint in India](https://www.instagram.com/reel/C6dhGglPvaf/)
+- **Content & Privacy Restrictions** — [Blocking account changes after iPhone theft](https://www.instagram.com/reel/CqBdcEYAkTg/)
+- **DeleteMe** — [Deleting personal data from ZoomInfo](https://www.instagram.com/reel/CzC5GGPOGLo/)
+- **DoorDash** — [Alleged food-delivery driver scoring exposé](https://www.instagram.com/p/DTEOKqUAfnu/)
+- **Emergency Response Support System** — [India's 112 emergency response app](https://www.instagram.com/reel/Cw0Ch6zMQcf/)
+- **Family Sharing** — [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/)
+- **FASTag** — [FASTag scanner failure at toll booths](https://www.instagram.com/reel/CxkMkINNu4u/)
+- **FutureApps** — [Finding hidden cameras in hotel rooms](https://www.instagram.com/reel/CrygSspgXkS/)
+- **Google Inactive Account Manager** — [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/)
+- **Hidden Camera Detector** — [Finding hidden cameras in hotel rooms](https://www.instagram.com/reel/CrygSspgXkS/), [Hidden camera detector app for hotels and trial rooms](https://www.instagram.com/reel/CqX4ja-DCky/)
+- **IMEI** — [Blocking a lost or stolen phone via CEIR](https://www.instagram.com/reel/CrKSqtjSRd8/)
+- **Instagram** — [Securing an Instagram account](https://www.instagram.com/reel/Cudex0St1uQ/)
+- **iPhone** — [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/), [Blocking account changes after iPhone theft](https://www.instagram.com/reel/CqBdcEYAkTg/)
+- **KYM - Know Your Mobile** — [Block a lost or stolen phone via CEIR](https://www.instagram.com/reel/CqspI1AgiGg/)
+- **Legacy Contact** — [Setting a phone legacy contact](https://www.instagram.com/reel/CpjxY2fjHPl/)
+- **Mikey the Cat** — [Opting out of data-broker sites](https://www.instagram.com/reel/Cw5YEG3AI_C/)
+- **NHAI** — [FASTag scanner failure at toll booths](https://www.instagram.com/reel/CxkMkINNu4u/)
+- **Rajiv Makhni** — [Checking SIM cards registered in your name](https://www.instagram.com/reel/C9qF63EychP/)
+- **Reddit** — [Alleged food-delivery driver scoring exposé](https://www.instagram.com/p/DTEOKqUAfnu/)
+- **Sanchar Saathi** — [Checking SIM cards registered in your name](https://www.instagram.com/reel/C9qF63EychP/), [Checking SIMs linked to your Aadhaar](https://www.instagram.com/reel/Cuoy3PtJplx/)
+- **Screen Time** — [Blocking account changes after iPhone theft](https://www.instagram.com/reel/CqBdcEYAkTg/)
+- **Spokeo** — [Opting out of data-broker sites](https://www.instagram.com/reel/Cw5YEG3AI_C/)
+- **StopNCII.org** — [Reporting deepfaked intimate images](https://www.instagram.com/reel/Cvrt6mxMwYi/), [Removing non-consensual intimate images](https://www.instagram.com/reel/CxPhnqjMnnf/)
+- **TAFCOP** — [Checking SIMs linked to your Aadhaar](https://www.instagram.com/reel/Cuoy3PtJplx/)
+- **Telecommunications Act 2023** — [Checking SIM cards registered in your name](https://www.instagram.com/reel/C9qF63EychP/)
+- **Uber Eats** — [Alleged food-delivery driver scoring exposé](https://www.instagram.com/p/DTEOKqUAfnu/)
+- **ZoomInfo** — [Deleting personal data from ZoomInfo](https://www.instagram.com/reel/CzC5GGPOGLo/)
