@@ -364,3 +364,5 @@
 - Not returned by Instagram, not yet documented: 0
 - Confidence: {'high': 3}
 - Low-confidence entries held out of `unsaved`: 0
+
+- Batch Rel, Fitness, Tools, Learn, Job, Finance, Health, Outfit, Photography, Motivation & Mindset, Random, Business, Skin care, Comedy & Memes, Goto, Hairfall, Trip, Communication, Unveiled, Movies & Shows, Bike & Car, Home & DIY, Safety & Scams, Parenting, Neeew, House Planning/Real Estate, New, Appearance, Yoga, Wedding, Trending Music, Tech & Gadgets, Food & Restaurants, Shopping & Products, News & Current Affairs, Art & Design, Recipes, Spirituality, Just do it, Info, Other, Sports, Gaming, Interesting: pushed commit 4e4f24b (verified on GitHub); 1764 confident entries newly added to `unsaved` (verified count 1914); low-confidence held.
