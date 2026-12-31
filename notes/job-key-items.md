@@ -1,6 +1,6 @@
 # Job — named items index
 
-Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 149 documented posts. 338 unique named items; 37 are mentioned in more than one saved post.
+Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 150 documented posts. 341 unique named items; 37 are mentioned in more than one saved post.
 
 ## Mentioned more than once
 
@@ -78,6 +78,7 @@ Deduplicated list of named tools, works, places, products and other takeaways me
 - **Canonical Careers** — [Remote jobs paying in USD: boards and company career pages](https://www.instagram.com/reel/DaqZXcJItdl/)
 - **Canva** — [Print-on-demand kids' clothing inspired by Edamama](https://www.instagram.com/reel/Crf-N1kuHQj/), [Using ChatGPT and Canva for resumes and interview prep](https://www.instagram.com/reel/Crw9e0JAkYo/)
 - **Career Contessa** — [Introducing yourself with emotion, not a resume list](https://www.instagram.com/reel/CxqF50wrs0m/)
+- **Career Strategy For People With Too Many Interests — Knowspire** — [Three videos for finding your passion and career](https://www.instagram.com/reel/DhkLOY1BDin/)
 - **Career Jet** — [Country job websites that may offer visa sponsorship](https://www.instagram.com/reel/DfokS59pRV4/)
 - **Career One** — [Country job websites that may offer visa sponsorship](https://www.instagram.com/reel/DfokS59pRV4/)
 - **career-ops** — [Open-source AI job hunter built with Claude](https://www.instagram.com/reel/Det1s9DKUpv/)
@@ -193,6 +194,8 @@ Deduplicated list of named tools, works, places, products and other takeaways me
 - **HireVue** — [Harvard interview preparation resources](https://www.instagram.com/reel/C09ywT_M9Gx/)
 - **How to Change Careers when You're Lost** — [Five TEDx talks for people unsure about their career](https://www.instagram.com/reel/Crf8In3J1Xk/)
 - **How to find and do work you love** — [Five TEDx talks for people unsure about their career](https://www.instagram.com/reel/Crf8In3J1Xk/)
+- **How to Find Your Passion and Make it Your Job — Emma Rosen, TEDxYouth@Manchester** — [Three videos for finding your passion and career](https://www.instagram.com/reel/DhkLOY1BDin/)
+- **How to Find Your Purpose — Robert Greene & Dr. Andrew Huberman** — [Three videos for finding your passion and career](https://www.instagram.com/reel/DhkLOY1BDin/)
 - **html.com** — [Free websites for learning programming topics](https://www.instagram.com/p/CrDkh8Dvjkx/)
 - **HubSpot Academy** — [Three online courses to add to a CV](https://www.instagram.com/reel/Ceqk8hHtq7J/)
 - **Hulu** — [Use LinkedIn profiles to improve resume bullets](https://www.instagram.com/reel/CdnnwXDldeD/), [Resume hack: mine LinkedIn role descriptions](https://www.instagram.com/reel/CWyjCoWl8V-/)

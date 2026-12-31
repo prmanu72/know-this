@@ -1,9 +1,9 @@
 # Job
 
-Documented from Prashanth's Instagram saved collection **Job** on 28 December 2026. Instagram returned **149 of 154** posts in the collection; the remaining 5 were not returned and are not documented here yet. Summaries are in our own words, with links back to the original posts. No captions or transcripts are reproduced.
+Documented from Prashanth's Instagram saved collection **Job** on 28 December 2026. Instagram returned **149 of 154** posts in the collection on 28 December 2026; the remaining 5 were not returned and are not documented here yet. One further reel shared by Prashanth on 31 December 2026 is documented below. Summaries are in our own words, with links back to the original posts. No captions or transcripts are reproduced.
 
-**Entries:** 149  
-**Status:** documented 28 December 2026. High/medium-confidence entries are added to the `unsaved` collection after this file is verified on GitHub; 8 low-confidence entries are held for a visual check.
+**Entries:** 150  
+**Status:** documented 28 December 2026, updated 31 December 2026. High/medium-confidence entries are added to the `unsaved` collection after this file is verified on GitHub; 8 low-confidence entries are held for a visual check.
 
 ## Contents
 
@@ -30,7 +30,7 @@ Documented from Prashanth's Instagram saved collection **Job** on 28 December 20
 - Remote jobs — 2
 - AI for job search — 2
 - Job — Immigration and visas — 2
-- Career guidance — 2
+- Career guidance — 3
 - Communication skills — 2
 - Job — UK visa sponsorship — 2
 - Programming projects — 1
@@ -822,7 +822,7 @@ Demonstrates the F1 Hire browser add-on, which flags whether a company has spons
 
 **Tags:** h1b, visa-sponsorship, job-search, browser-extension
 
-## Career guidance (2)
+## Career guidance (3)
 
 ### Five TEDx talks for people unsure about their career
 
@@ -843,6 +843,18 @@ The reel shows searching a degree subject, using criminology as the example, on 
 **Named:** prospects.ac.uk
 
 **Tags:** career-guidance, degrees, students, job-options
+
+### Three videos for finding your passion and career
+
+[@zeel.careercounselor](https://www.instagram.com/zeel.careercounselor/) · reel · 2026-12-30 · [original post](https://www.instagram.com/reel/DhkLOY1BDin/)
+
+A career counsellor reassures viewers worried about not finding their passion or career in the age of AI, pointing to three YouTube talks: Emma Rosen on trying 25 careers before turning 25, Knowspire on organising too many interests into a money-maker, soul stuff and a curiosity shelf, and Robert Greene with Andrew Huberman on finding purpose through early inclinations. The reel asks viewers to comment for the links; the direct video links are included below.
+
+**Named:** [How to Find Your Passion and Make it Your Job — Emma Rosen, TEDxYouth@Manchester](https://www.youtube.com/watch?v=8Swu8iiuFx4), [Career Strategy For People With Too Many Interests — Knowspire](https://www.youtube.com/watch?v=Jq-3EtFDjbs), [How to Find Your Purpose — Robert Greene & Dr. Andrew Huberman](https://www.youtube.com/watch?v=WzrALzUnZ0g)
+
+**Tags:** career-guidance, passion, purpose, career-change, talks
+
+> Note: Shared by Prashanth on 31 December 2026 and documented in Job under Career guidance; it was not in the 28 December saved-collection fetch.
 
 ## Communication skills (2)
 
