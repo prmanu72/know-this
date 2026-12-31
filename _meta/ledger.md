@@ -372,3 +372,9 @@
 - Added 1 reel shared by Prashanth on 31 December 2026: [Three videos for finding your passion and career](https://www.instagram.com/reel/DhkLOY1BDin/) by @zeel.careercounselor, under Career guidance.
 - Named items documented with direct YouTube links: Emma Rosen TEDx talk, Knowspire career-strategy video, and Robert Greene & Andrew Huberman purpose clip.
 - Job entries: 149 → 150. This reel was not in the 28 December saved-collection fetch, so it was not added to `unsaved`.
+
+## Tools — addition, 31 December 2026
+
+- Added 1 reel shared by Prashanth on 31 December 2026: [Jane Street's Socratic Tutor AI skill](https://www.instagram.com/reel/DhljfKuIhpf/) by @allenvert, under AI agent tools.
+- Named item documented with direct GitHub link: Jane Street's Socratic Tutor skill (janestreet/agent_skills).
+- Tools entries: 171 → 172. This reel was not in the 28 December saved-collection fetch, so it was not added to `unsaved`.

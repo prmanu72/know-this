@@ -1,6 +1,6 @@
 # Tools — named items index
 
-Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 171 documented posts. 551 unique named items; 45 are mentioned in more than one saved post.
+Deduplicated list of named tools, works, places, products and other takeaways mentioned across the 172 documented posts. 553 unique named items; 45 are mentioned in more than one saved post.
 
 ## Mentioned more than once
 
@@ -309,6 +309,7 @@ Deduplicated list of named tools, works, places, products and other takeaways me
 - **iptv-org/iptv** — [Watching free IPTV channels via GitHub playlists](https://www.instagram.com/reel/CormsJqJt6W/)
 - **iucnredlist.org** — [Platforms for finding hard-to-access information](https://www.instagram.com/reel/DcWLD6nyL5K/)
 - **jack** — [Paddock stands, rollers and a jack for bike maintenance](https://www.instagram.com/reel/C_4o9aCgij0/)
+- **janestreet/agent_skills** — [Jane Street's Socratic Tutor AI skill](https://www.instagram.com/reel/DhljfKuIhpf/)
 - **Jasper.ai/art** — [Five AI and automation websites](https://www.instagram.com/reel/CmPJihNjy-L/)
 - **javascript-30** — [Nineteen GitHub repositories for developers](https://www.instagram.com/reel/ClTeXVpjGTI/)
 - **jitter.video** — [Animated GIF profile picture for Gmail](https://www.instagram.com/reel/Cvwr1yXgtLz/)
@@ -511,6 +512,7 @@ Deduplicated list of named tools, works, places, products and other takeaways me
 - **Snapseed** — [Phone apps for photographers and creators](https://www.instagram.com/reel/Cu3aqqFOYNR/)
 - **Social Studio AI** — [AI Instagram post generator](https://www.instagram.com/reel/CXQBLNTDbWU/)
 - **socialstudio.ai** — [AI Instagram post generator](https://www.instagram.com/reel/CXQBLNTDbWU/)
+- **Socratic Tutor — janestreet/agent_skills** — [Jane Street's Socratic Tutor AI skill](https://www.instagram.com/reel/DhljfKuIhpf/)
 - **Sora 2** — [Paid AI creative tools and claimed free alternatives](https://www.instagram.com/reel/DPzfpFnDFLU/)
 - **Sound Center** — [Ten open-source apps with full source code](https://www.instagram.com/p/DfaRSjDksfV/)
 - **SoundQ** — [Free websites and apps for video makers](https://www.instagram.com/reel/C0A2c4dL9R8/)

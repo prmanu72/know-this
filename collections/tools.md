@@ -1,9 +1,9 @@
 # Tools
 
-Documented from Prashanth's Instagram saved collection **Tools** on 28 December 2026. Instagram returned **171 of 173** posts in the collection; the remaining 2 were not returned and are not documented here yet. Summaries are in our own words, with links back to the original posts. No captions or transcripts are reproduced.
+Documented from Prashanth's Instagram saved collection **Tools** on 28 December 2026. Instagram returned **171 of 173** posts in the collection on 28 December 2026; the remaining 2 were not returned and are not documented here yet. One further reel shared by Prashanth on 31 December 2026 is documented below. Summaries are in our own words, with links back to the original posts. No captions or transcripts are reproduced.
 
-**Entries:** 171  
-**Status:** documented 28 December 2026. High/medium-confidence entries are added to the `unsaved` collection after this file is verified on GitHub; 11 low-confidence entries are held for a visual check.
+**Entries:** 172  
+**Status:** documented 28 December 2026, updated 31 December 2026. High/medium-confidence entries are added to the `unsaved` collection after this file is verified on GitHub; 11 low-confidence entries are held for a visual check.
 
 ## Contents
 
@@ -15,7 +15,7 @@ Documented from Prashanth's Instagram saved collection **Tools** on 28 December 
 - Developer tools — 3
 - AI voice tools — 3
 - Documentation tools — 3
-- AI agent tools — 3
+- AI agent tools — 4
 - AI video — 2
 - Research tools — 2
 - Government services — 2
@@ -437,7 +437,7 @@ The Scribe Chrome extension records clicks in the browser and automatically buil
 
 **Tags:** documentation, chrome-extension, sops, productivity
 
-## AI agent tools (3)
+## AI agent tools (4)
 
 ### Testing Agent Reach for AI agent platform access
 
@@ -468,6 +468,18 @@ Part one of a Telugu tutorial shows cancelling a paid Grok plan and installing a
 **Named:** agentes.chat, OpenBot 1.0, GrokBot, ChatGPT, Claude
 
 **Tags:** ai-agents, self-hosted, open-source, grok
+
+### Jane Street's Socratic Tutor AI skill
+
+[@allenvert](https://www.instagram.com/allenvert/) · reel · 2026-12-30 · [original post](https://www.instagram.com/reel/DhljfKuIhpf/)
+
+Jane Street released an open-source AI skill, Socratic Tutor, that teaches by asking questions instead of giving answers straight away. It starts with a short diagnostic, builds a personalised skill map rating each subskill from 0 (unaware) to 5 (can teach it / handle edge cases), asks one question at a time, and revisits earlier concepts — demonstrated in the reel with binary search. It is a single SKILL.md file: copy it into ChatGPT, Claude or Gemini, or clone the repo. The reel asks viewers to comment for the link; the direct link is below.
+
+**Named:** [Socratic Tutor — janestreet/agent_skills](https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor/SKILL.md), janestreet/agent_skills
+
+**Tags:** ai-agents, ai-skill, learning, socratic-tutor, open-source, quant
+
+> Note: Shared by Prashanth on 31 December 2026 and documented in Tools under AI agent tools; it was not in the 28 December saved-collection fetch.
 
 ## AI video (2)
 
